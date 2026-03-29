@@ -99,6 +99,7 @@
             // lblCeskeSlovo
             // 
             lblCeskeSlovo.AutoSize = true;
+            lblCeskeSlovo.BackColor = Color.Transparent;
             lblCeskeSlovo.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 238);
             lblCeskeSlovo.Location = new Point(27, 140);
             lblCeskeSlovo.Name = "lblCeskeSlovo";
@@ -138,13 +139,14 @@
             // chkNahodne
             // 
             chkNahodne.AutoSize = true;
+            chkNahodne.BackColor = Color.Transparent;
             chkNahodne.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
             chkNahodne.Location = new Point(27, 315);
             chkNahodne.Name = "chkNahodne";
             chkNahodne.Size = new Size(142, 25);
             chkNahodne.TabIndex = 5;
             chkNahodne.Text = "Náhodné pořadí";
-            chkNahodne.UseVisualStyleBackColor = true;
+            chkNahodne.UseVisualStyleBackColor = false;
             chkNahodne.CheckedChanged += chkNahodne_CheckedChanged;
             // 
             // statusStrip1
@@ -196,6 +198,8 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackgroundImage = Properties.Resources.unnamed;
+            BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(444, 397);
             Controls.Add(btnZastavit);
             Controls.Add(btnStart);
@@ -207,9 +211,11 @@
             Controls.Add(txtOdpoved);
             Controls.Add(lblCeskeSlovo);
             Controls.Add(menuStrip1);
+            FormBorderStyle = FormBorderStyle.Fixed3D;
             MainMenuStrip = menuStrip1;
+            MaximizeBox = false;
             Name = "Form1";
-            Text = "Form1";
+            Text = "Překladová hra";
             Load += Form1_Load;
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
